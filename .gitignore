@@ -16,3 +16,4 @@ output/playwright/
 test-results/
 vendor
 /status.md
+/private/

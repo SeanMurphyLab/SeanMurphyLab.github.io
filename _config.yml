@@ -233,6 +233,7 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
+  - private/
   - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
